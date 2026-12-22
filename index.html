@@ -1,130 +1,57 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>مواعيد مجموعات التحفيظ</title>
-<meta name="claude:search" content="جدول أسبوعي لمجموعات مكتب تحفيظ القرآن يعرض اليوم والساعة واسم المجموعة، مع تصفية حسب اليوم.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Tajawal:wght@400;700&display=swap">
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شركة الصالحين للرخام</title>
+<meta name="claude:search" content="معرض رخام شركة الصالحين: اختار سلفيا أو صني ريشة أو صني فص، شوف الصور مكبرة، حدد الخامة والسمك والكمية وابعت الطلب على واتساب.">
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@600&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--bg:#f3f8f6;--card:#fff;--ink:#14332c;--mute:#55706a;--main:#0f6b57;--on:#fff;--line:#cfe0da;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1f1c;--card:#172c28;--ink:#e6f2ee;--mute:#9cb8b0;--main:#5cc7ab;--on:#08201a;--line:#2b4841}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1f1c;--card:#172c28;--ink:#e6f2ee;--mute:#9cb8b0;--main:#5cc7ab;--on:#08201a;--line:#2b4841}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;line-height:1.6}
-main{max-width:36rem;margin:auto;padding:1.5rem 1rem}
-h1{font-family:Amiri,serif;color:var(--main);font-size:2rem;margin:0 0 1rem}
-nav{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:1.2rem}
-button{font:inherit;padding:.3rem .8rem;border:1px solid var(--line);border-radius:2rem;background:var(--card);color:var(--ink);cursor:pointer}
-button[aria-pressed="true"]{background:var(--main);color:var(--on);border-color:var(--main)}
-h2{font-size:1.15rem;margin:1.4rem 0 .3rem;border-bottom:2px solid var(--main)}
-.row{display:flex;justify-content:space-between;gap:1rem;padding:.7rem .8rem;background:var(--card);border-bottom:1px solid var(--line)}
-.row span:nth-child(2){color:var(--mute);white-space:nowrap;margin-inline-start:auto}
-form{display:grid;gap:.6rem;margin-top:2rem}
-input{font:inherit;width:100%;padding:.5rem;border:1px solid var(--line);border-radius:.4rem;background:var(--card);color:var(--ink)}
-fieldset{border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.3rem .9rem}
-fieldset input{width:auto}
-</style>
-</head>
-<body>
-<main>
-<h1>مواعيد مجموعات التحفيظ</h1>
-<nav id="filters"></nav>
-<p id="state" role="status">بنحمّل المواعيد…</p>
-<div id="list"></div>
-<form id="add">
-<h2>إضافة مجموعة</h2>
-<label>اسم المجموعة <input id="name" required></label>
-<label>الساعة <input id="time" type="time" required></label>
-<fieldset id="checks"><legend>الأيام</legend></fieldset>
-<button>إضافة</button>
-<label>مفتاح GitHub (أول مرة على الجهاز بس) <input id="token" type="password" autocomplete="off"></label>
-<p id="msg" role="status"></p>
-</form>
-</main>
+:root{--bg:#faf8f5;--card:#fff;--ink:#1f1d1a;--mute:#6b665e;--gold:#c6a77a;--head:#1f1d1a;color-scheme:light;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:400 17px/1.7 Tajawal,Tahoma,sans-serif}
+.w{max-width:960px;margin:auto;padding:0 14px 90px}h1,h2,h3{font-family:'Reem Kufi',Tahoma,sans-serif;line-height:1.4}
+header{text-align:center;padding:28px 12px;margin:0 -14px 18px;background:#1f1d1a;border-bottom:5px solid var(--gold);border-radius:0 0 28px 28px}h1{font-size:clamp(2.3rem,11vw,4rem);color:#e6cfa6}header p{color:#eee8df}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171614;--card:#23211e;--ink:#f3efe8;--mute:#b3ada3;--head:#e6cfa6;color-scheme:dark}}:root[data-theme=dark]{--bg:#171614;--card:#23211e;--ink:#f3efe8;--mute:#b3ada3;--head:#e6cfa6;color-scheme:dark}
+button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:2px solid var(--gold)}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.tabs button{height:120px;border:2px solid transparent;border-radius:60px 60px 8px 8px;background-size:cover;background-position:center;display:flex;align-items:flex-end;padding:0;overflow:hidden}
+.tabs span{width:100%;background:#000b;color:#fff;font-weight:700}.tabs [aria-pressed=true]{border-color:var(--gold)}.tabs [aria-pressed=true] span{background:var(--gold);color:#141210}
+.stage{display:grid;gap:16px;margin-top:20px}@media(min-width:720px){.stage{grid-template-columns:1.2fr 1fr;align-items:start}}
+#big{width:100%;height:min(115vw,540px);object-fit:cover;border-radius:10px;display:block;cursor:zoom-in}
+#th{display:flex;gap:8px;overflow-x:auto;padding-top:8px}#th button{border:2px solid transparent;border-radius:8px;padding:0;background:none;flex:none}#th [aria-pressed=true]{border-color:var(--gold)}#th img{width:62px;height:62px;object-fit:cover;border-radius:6px;display:block}
+.p{background:var(--card);border-radius:14px;padding:18px;border-top:4px solid var(--gold);box-shadow:0 6px 20px #0001}h2{color:var(--head);font-size:2rem}h3{font-size:1rem;color:var(--mute);margin:14px 0 6px}
+.seg{display:flex;gap:6px}.seg button{flex:1;padding:8px;border:1px solid #6d6355;border-radius:6px;background:none}.seg [aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#141210;font-weight:700}
+.edge{height:80px;display:flex;align-items:center;margin-top:10px}#edge{width:100%;background-size:cover;background-position:center;border-radius:2px;border-top:2px solid #fff9;box-shadow:0 8px 14px #000a;transition:height .25s}
+input{width:100%;padding:10px;border-radius:6px;border:1px solid #6d6355;background:var(--bg);color:var(--ink);font:inherit}
+a.go{display:block;text-align:center;background:#1c7a4a;color:#fff;font-weight:700;text-decoration:none;padding:12px;border-radius:8px;margin-top:16px}
+.sp{margin-top:40px;background:#efe6d8;color:#1f1d1a;border-radius:16px;padding:24px;text-align:center}.sp h2{color:#6e5433}
+footer{text-align:center;padding-top:36px;color:var(--mute)}
+.bar{position:fixed;bottom:0;inset-inline:0;background:var(--card);padding:8px 14px calc(8px + env(safe-area-inset-bottom,0px))}.bar a.go{margin:0;max-width:930px;margin-inline:auto}
+dialog{border:0;padding:0;background:#000;max-width:100vw;max-height:100vh;margin:auto}dialog img{max-width:100vw;max-height:90vh;display:block}dialog::backdrop{background:#000e}
+@media(prefers-reduced-motion:reduce){#edge{transition:none}}
+</style></head><body><div class="w">
+<header><h1>شركة الصالحين</h1><p>رخام سلفيا وصني من شق التعبان</p></header>
+<nav class="tabs" id="tabs" aria-label="أنواع الرخام"></nav>
+<main class="stage">
+<div><img id="big" alt=""><div id="th"></div></div>
+<div class="p"><h2 id="nm"></h2><p style="color:var(--mute)">دوس على الصورة عشان تكبرها</p>
+<h3>الخامة</h3><div class="seg" id="g"></div><h3>السمك</h3><div class="seg" id="t"></div><div class="edge"><div id="edge" role="img"></div></div>
+<h3><label for="q">الكمية بالمتر (لو تعرفها)</label></h3><input id="q" inputmode="decimal" placeholder="مثال: 20">
+<a class="go" id="go" target="_blank" rel="noopener">اسأل عن سعر اختيارك</a></div></main>
+<section class="sp"><h2>طلب مخصوص على مزاجك</h2><p>مقاس معين، سمك مختلف، أو شكل شفته وعجبك؟ ابعت التفاصيل أو الصورة ونتفق.</p><a class="go" id="sp" target="_blank" rel="noopener">ابعت طلبك المخصوص</a></section>
+<footer><h2>العنوان</h2><p>شق التعبان، دخلة حجاج، شركة الصالحين</p><p>واتساب <bdi>01012966921</bdi></p></footer></div>
+<div class="bar"><a class="go" id="ft" target="_blank" rel="noopener">كلمنا على واتساب</a></div>
+<dialog id="z"><form method="dialog"><button style="width:100%;padding:10px;background:#222;border:0">إغلاق</button></form><img id="zi" alt="صورة مكبرة"></dialog>
 <script>
-let groups = [];
-const days = ["السبت","الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة"];
-let current = "الكل";
-const say = t => document.getElementById("msg").textContent = t;
-function render(){
-  const nav = document.getElementById("filters"), list = document.getElementById("list");
-  nav.innerHTML = ""; list.innerHTML = "";
-  ["الكل", ...days].forEach(d => {
-    const b = document.createElement("button");
-    b.textContent = d;
-    b.setAttribute("aria-pressed", d === current);
-    b.onclick = () => { current = d; render(); };
-    nav.append(b);
-  });
-  (current === "الكل" ? days : [current]).forEach(day => {
-    const found = groups.filter(g => g[1].includes(day));
-    if (!found.length && current === "الكل") return;
-    const h = document.createElement("h2"); h.textContent = day; list.append(h);
-    if (!found.length) list.append("مفيش مجموعات في اليوم ده.");
-    found.forEach(g => {
-      const row = document.createElement("div"); row.className = "row";
-      [g[0], g[2]].forEach(t => { const s = document.createElement("span"); s.textContent = t; row.append(s); });
-      const x = document.createElement("button"); x.textContent = "مسح";
-      x.onclick = () => {
-        if (x.textContent === "مسح") { x.textContent = "تأكيد المسح من كل الأيام"; return; }
-        change(list => list.filter(i => i.id !== g[3]));
-      };
-      row.append(x);
-      list.append(row);
-    });
-  });
-}
-days.forEach(d => {
-  const l = document.createElement("label"), c = document.createElement("input");
-  c.type = "checkbox"; c.value = d; l.append(c, " " + d);
-  document.getElementById("checks").append(l);
-});
-
-const owner = location.hostname.split(".")[0];
-const repo = location.pathname.split("/").filter(x => x && !x.endsWith(".html"))[0] || location.hostname;
-const api = `https://api.github.com/repos/${owner}/${repo}/contents/data.json`;
-const token = () => { try { return localStorage.getItem("ghToken") || ""; } catch (e) { return ""; } };
-async function read(){
-  const h = { Accept: "application/vnd.github+json" };
-  if (token()) h.Authorization = "Bearer " + token();
-  const r = await fetch(api, { headers: h, cache: "no-store" });
-  if (r.status === 404) return { list: [] };
-  if (!r.ok) throw new Error(r.status);
-  const j = await r.json();
-  const bytes = Uint8Array.from(atob(j.content.replace(/\n/g, "")), c => c.charCodeAt(0));
-  return { list: JSON.parse(new TextDecoder().decode(bytes)), sha: j.sha };
-}
-function show(list){
-  groups = list.map(i => [i.name, i.days, i.time, i.id]);
-  document.getElementById("state").textContent = list.length ? "" : "لسه مفيش مجموعات.";
-  render();
-}
-async function change(edit){
-  const t = document.getElementById("token").value.trim();
-  try { if (t) localStorage.setItem("ghToken", t); } catch (e) {}
-  if (!token()) { say("اكتب مفتاح GitHub الأول."); return false; }
-  say("بيتحفظ…");
-  try {
-    const { list, sha } = await read();
-    const next = edit(list);
-    const content = btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(next))));
-    const r = await fetch(api, { method: "PUT", headers: { Authorization: "Bearer " + token() }, body: JSON.stringify({ message: "update schedule", content, sha }) });
-    if (!r.ok) throw new Error(r.status);
-    show(next); say("اتحفظ."); return true;
-  } catch (e) { say("الحفظ منجحش، راجع المفتاح وجرّب تاني. " + e.message); return false; }
-}
-document.getElementById("add").onsubmit = async e => {
-  e.preventDefault();
-  const picked = [...document.querySelectorAll("#checks input:checked")].map(c => c.value);
-  if (!picked.length) return say("اختار يوم واحد على الأقل.");
-  const [h, m] = document.getElementById("time").value.split(":");
-  const item = { id: "g" + Date.now(), name: document.getElementById("name").value, days: picked, time: (h % 12 || 12) + ":" + m + (h < 12 ? " ص" : " م") };
-  if (await change(list => [...list, item])) e.target.reset();
-};
-render();
-read().then(r => show(r.list)).catch(() => document.getElementById("state").textContent = "مقدرناش نحمّل المواعيد، حدّث الصفحة بعد شوية.");
-</script>
-</body>
-</html>
+const $=i=>document.getElementById(i),wa=t=>'https://wa.me/201012966921?text='+encodeURIComponent(t);
+const D={selfia:['سلفيا',[547,546,541,540,539]],risha:['صني ريشة',[548,549]],fos:['صني فص',[550]]};
+let k='selfia',g='سوبر',t=2,i=0;
+const src=n=>`p${n}.jpg`;
+function btn(box,label,on,fn){const b=document.createElement('button');b.type='button';b.innerHTML=label;b.setAttribute('aria-pressed',on);b.onclick=fn;box.append(b);return b}
+function draw(){const[n,p]=D[k];['tabs','th','g','t'].forEach(x=>$(x).innerHTML='');
+for(const key in D){btn($('tabs'),`<span>${D[key][0]}</span>`,key==k,()=>{k=key;i=0;history.replaceState(null,'','#'+key);draw()}).style.backgroundImage=`url(${src(D[key][1][0])})`}
+$('big').src=src(p[i]);$('big').alt='رخام '+n;$('nm').textContent=n;
+if(p.length>1)p.forEach((x,j)=>btn($('th'),`<img src="${src(x)}" alt="صورة ${j+1}">`,j==i,()=>{i=j;draw()}));
+['سوبر','وسط'].forEach(v=>btn($('g'),v,v==g,()=>{g=v;draw()}));
+[2,3,4].forEach(v=>btn($('t'),v+' سم',v==t,()=>{t=v;draw()}));
+const e=$('edge');e.style.height=t*14+'px';e.style.backgroundImage=`url(${src(p[i])})`;e.setAttribute('aria-label','شكل حرف اللوح بسمك '+t+' سم');link()}
+function link(){const q=$('q').value.trim();$('go').href=wa(`السلام عليكم، عايز أعرف سعر رخام ${D[k][0]}، خامة ${g}، سمك ${t} سم${q?'، الكمية '+q+' متر':''}`)}
+$('q').oninput=link;$('big').onclick=()=>{$('zi').src=$('big').src;$('z').showModal()};
+$('sp').href=wa('السلام عليكم، عايز أعمل طلب مخصوص');$('ft').href=wa('السلام عليكم، عايز أستفسر عن الأنواع والأسعار');
+if(D[location.hash.slice(1)])k=location.hash.slice(1);draw();
+</script></body></html>
